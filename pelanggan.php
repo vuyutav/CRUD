@@ -8,7 +8,6 @@
 <a href="?add" class="btn btn-primary mb-3"><i class="fa fa-plus"></i> Tambah Pelanggan</a>
 
 <?php 
-// CRUD
 if(isset($_POST['save'])){
     mysqli_query($conn, "INSERT INTO pelanggan VALUES(NULL,'$_POST[nama]','$_POST[no_hp]')");
     echo "<div class='alert alert-success'>Pelanggan ditambahkan!</div>";

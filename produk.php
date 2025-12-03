@@ -8,7 +8,6 @@
 <a href="?add" class="btn btn-primary mb-3"><i class="fa fa-plus"></i> Tambah Produk</a>
 
 <?php 
-// CREATE
 if(isset($_POST['save'])){
     $nama  = $_POST['nama'];
     $harga = $_POST['harga'];
@@ -17,7 +16,6 @@ if(isset($_POST['save'])){
     echo "<div class='alert alert-success'>Produk berhasil ditambahkan!</div>";
 }
 
-// UPDATE
 if(isset($_POST['update'])){
     $id    = $_POST['id'];
     $nama  = $_POST['nama'];
@@ -27,14 +25,12 @@ if(isset($_POST['update'])){
     echo "<div class='alert alert-warning'>Produk berhasil diperbarui!</div>";
 }
 
-// DELETE
 if(isset($_GET['delete'])){
     $id = $_GET['delete'];
     mysqli_query($conn, "DELETE FROM produk WHERE id_produk='$id'");
     echo "<div class='alert alert-danger'>Produk berhasil dihapus!</div>";
 }
 
-// FORM TAMBAH / EDIT
 if(isset($_GET['add']) || isset($_GET['edit'])){
     
     $row = ['nama_produk'=>'','harga'=>'','stok'=>''];
